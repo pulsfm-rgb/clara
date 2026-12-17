@@ -11,6 +11,12 @@
  },
  "mesaje": [
   {
+   "data": "17.12.2026",
+   "titlu": "Microsoft: actualizări de securitate din 8 decembrie – instalați-le",
+   "text": "Microsoft a publicat pe 8 decembrie 2026 un pachet de actualizări de securitate, iar DNSC recomandă instalarea lor cu prioritate. Au fost reparate vulnerabilități grave, unele deja folosite în atacuri. Ce faceți: pe calculatoarele cu Windows, Setări → Windows Update → „Căutare actualizări”, instalați tot și reporniți calculatorul. Dacă firma are server propriu (Windows Server, IIS sau Exchange), cereți firmei care vă administrează calculatoarele să verifice actualizările. Atenție și la e-mailurile care par trimise de firme cunoscute: au circulat mesaje false care păreau autentice; nu apăsați pe link-uri și nu deschideți atașamente neașteptate. Programul Dosar GDPR + NIS2 nu cere nicio acțiune. Vezi și „Ghid practic pentru angajați” (documentul nr. 42).",
+   "important": false
+  },
+  {
    "data": "12.12.2026",
    "titlu": "ANPC: s-a scos bannerul SOL, rămâne pictograma SAL",
    "text": "Platforma europeană SOL s-a închis, iar Ordinul ANPC 270/2026 a scos referințele la ea. Dacă vindeți online către consumatori, verificați subsolul site-ului: scoateți bannerul SOL și lăsați pe prima pagină pictograma SAL (250 x 50 px), cu link către reclamatiisal.anpc.ro. Recomandat: lângă ea, datele firmei (CUI, Reg. Com., sediu) și linkurile către Termeni, GDPR și Retur. În program, pasul apare la „Ce aveți de făcut” din versiunea 4.9; dacă aveți o versiune mai veche, cereți-o gratuit: WhatsApp 0722 329 315.",
