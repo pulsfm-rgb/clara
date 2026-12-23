@@ -11,6 +11,12 @@
  },
  "mesaje": [
   {
+   "data": "23.12.2026",
+   "titlu": "Atenție la mesajele false de sărbători",
+   "text": "Directoratul Național de Securitate Cibernetică (DNSC) a avertizat pe 22 decembrie că, în perioada sărbătorilor, atacatorii trimit mesaje false: felicitări digitale, oferte speciale, cadouri, concursuri sau notificări de livrare. Un singur click pe un link greșit poate duce la furtul datelor personale, la instalarea unor programe periculoase sau la pierderi de bani. Ce puteți face: 1) verificați dacă expeditorul este cel real, nu doar numele afișat; 2) nu deschideți linkuri și atașamente la care nu vă așteptați; 3) nu introduceți date personale sau bancare pe pagini neverificate; 4) fiți atenți la mesajele care promit premii sau vă grăbesc să acționați imediat. Dacă ați dat click și nu sunteți sigur, schimbați parola contului respectiv și anunțați persoana care se ocupă de calculatoarele firmei dumneavoastră. Spuneți și angajaților să aibă aceeași grijă.",
+   "important": false
+  },
+  {
    "data": "17.12.2026",
    "titlu": "Microsoft: actualizări de securitate din 8 decembrie – instalați-le",
    "text": "Microsoft a publicat pe 8 decembrie 2026 un pachet de actualizări de securitate, iar DNSC recomandă instalarea lor cu prioritate. Au fost reparate vulnerabilități grave, unele deja folosite în atacuri. Ce faceți: pe calculatoarele cu Windows, Setări → Windows Update → „Căutare actualizări”, instalați tot și reporniți calculatorul. Dacă firma are server propriu (Windows Server, IIS sau Exchange), cereți firmei care vă administrează calculatoarele să verifice actualizările. Atenție și la e-mailurile care par trimise de firme cunoscute: au circulat mesaje false care păreau autentice; nu apăsați pe link-uri și nu deschideți atașamente neașteptate. Programul Dosar GDPR + NIS2 nu cere nicio acțiune. Vezi și „Ghid practic pentru angajați” (documentul nr. 42).",
